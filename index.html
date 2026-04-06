@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Finance Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+  <h1>💰 Smart Finance Dashboard</h1>
+
+  <div>
+    <select id="role">
+      <option value="Viewer">Viewer</option>
+      <option value="Admin">Admin</option>
+    </select>
+  </div>
+</header>
+
+<!-- CARDS -->
+<section class="cards">
+  <div class="card">
+    <h3>Total Balance</h3>
+    <p id="balance"></p>
+  </div>
+  <div class="card income">
+    <h3>Total Income</h3>
+    <p id="income"></p>
+  </div>
+  <div class="card expense">
+    <h3>Total Expense</h3>
+    <p id="expense"></p>
+  </div>
+</section>
+
+<!-- CHARTS -->
+<section class="charts">
+  <canvas id="lineChart"></canvas>
+  <canvas id="pieChart"></canvas>
+</section>
+
+<!-- TRANSACTIONS -->
+<section>
+  <h2>Transactions</h2>
+
+  <div class="controls">
+    <input type="text" id="search" placeholder="Search category...">
+    
+    <select id="filter">
+      <option value="All">All</option>
+      <option value="Food">Food</option>
+      <option value="Shopping">Shopping</option>
+      <option value="Salary">Salary</option>
+    </select>
+
+    <button id="addBtn">+ Add</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Date</th>
+        <th>Category</th>
+        <th>Amount</th>
+        <th>Type</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<!-- INSIGHTS -->
+<section class="insights">
+  <h2>Insights</h2>
+  <p id="insight"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
